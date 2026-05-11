@@ -157,7 +157,7 @@ body {
   width: 100px;
   height: 100px;
   border-radius: 50%;
-  background: radial-gradient(circle, #00ff00, green, #9bfb9b);
+  background: radial-gradient(circle at top left, #7dff7d, #00c853, #006400);
   color: rgba(211, 248, 205, 0.9);
   font-size: 3rem;
   font-weight: 600;
@@ -165,7 +165,7 @@ body {
   align-items: center;
   justify-content: center;
   position: absolute;
-  box-shadow: 0 0 40px -5px rgba(157, 244, 157, 0.7), 0 0 80px -10px rgba(0, 255, 0, 0.4);
+  box-shadow: 0 0 20px rgba(0, 255, 100, 0.8), 0 0 40px rgba(0, 255, 100, 0.5), 0 0 80px rgba(0, 255, 100, 0.3);
   cursor: pointer;
   text-shadow: 0 0 10px rgba(157, 244, 157, 0.9);
   z-index: 10;
